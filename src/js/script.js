@@ -607,12 +607,13 @@ function renderHeader() {
   headerContainer.innerHTML = `
     <header class="${headerPosition} top-0 left-0 right-0 flex items-center justify-between px-6 sm:px-10 py-6 z-50 ${headerBg}">
       <!-- Logo/Name - Left -->
-      <div class="text-white/90 text-xl sm:text-2xl font-bold uppercase tracking-wide">
-        <a href="${homePath}#home" class="hover:text-white transition-colors">Mohammed R.</a>
-      </div>
+      <a href="${homePath}#home" class="text-white/90 text-xl sm:text-2xl font-bold uppercase tracking-wide cursor-pointer hover:text-white transition-colors duration-200">
+        Mohammed R.
+      </a>
 
       <!-- Desktop Navigation - Center -->
       <nav class="hidden md:flex items-center justify-center gap-8 absolute left-1/2 transform -translate-x-1/2" aria-label="Main navigation">
+        <a href="${homePath}#home" class="text-white/90 text-sm uppercase tracking-wide hover:text-white transition-all duration-200" aria-label="Home">HOME</a>
         <a href="${homePath}#projects" class="text-white/90 text-sm uppercase tracking-wide hover:text-white transition-all duration-200" aria-label="Projects">PROJECTS</a>
         <a href="${homePath}#about" class="text-white/90 text-sm uppercase tracking-wide hover:text-white transition-all duration-200" aria-label="About">ABOUT</a>
       </nav>
@@ -643,6 +644,7 @@ function renderHeader() {
         </button>
       </div>
       <nav class="flex flex-col items-center justify-center h-full gap-8" aria-label="Mobile navigation">
+        <a href="${homePath}#home" class="text-white/90 text-2xl uppercase tracking-wide hover:text-white transition-all duration-200 text-center">HOME</a>
         <a href="${homePath}#projects" class="text-white/90 text-2xl uppercase tracking-wide hover:text-white transition-all duration-200 text-center">PROJECTS</a>
         <a href="${homePath}#about" class="text-white/90 text-2xl uppercase tracking-wide hover:text-white transition-all duration-200 text-center">ABOUT</a>
         <a href="${homePath}#contact" class="border-2 border-white/50 rounded-full py-3 px-8 text-sm uppercase tracking-wide text-white/90 hover:border-white hover:bg-white hover:text-black transition-all duration-200 text-center">OPEN FOR Work</a>
