@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OFF - Mohammed Rafeq</title>
+    <link rel="stylesheet" href="../src/css/styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body>
+    <!-- Background Image -->
+    <div class="header-bg">
+        <img src="../src/assets/header-bg-color.png" alt="">
+    </div>
+
+    <!-- Header Container (will be populated by JavaScript) -->
+    <div id="header-container"></div>
+
+    <!-- Project Content -->
+    <section class="project-section" style="padding-top: 100px;">
+        <div class="project-container">
+            <!-- Back Button -->
+            <a href="../index.html#projects" class="back-button">
+                <img src="../src/assets/right-arrow.png" alt="Back" class="back-arrow back-arrow-left">
+                Back to Projects
+            </a>
+
+            <!-- Project Header -->
+            <div class="project-header">
+                <h1 class="project-title">A User-Centered App for Managing Sensory Overload</h1>
+                <p class="project-subtitle">UX/UI Designer · Mobile Developer</p>
+                <div class="project-meta">
+                    <span class="meta-item"><strong>Tools:</strong> Figma · Flutter · Jira </span>
+                    <span class="meta-item"><strong>Duration:</strong> 8 weeks</span>
+                </div>
+            </div>
+
+            <!-- Overview Section -->
+            <div class="project-content">
+                <div class="project-overview">
+                    <h2>Overview</h2>
+                    <p>
+                        OFF is a smart mobile app designed to help users manage sensory overload through calming features, personalized support, and seamless interaction.
+                    </p>
+                    <p>
+                        The app's goal is to create a stress-free, user-centered experience that adapts to individual needs through calming sounds, organization tools, and soothing design.
+                    </p>
+                </div>
+
+                <!-- Hero Image -->
+                <div class="project-hero-image flex justify-center items-center">
+                    <img src="../src/assets/off/2.png" alt="Hero mockup — nature-themed background or phone screen with app UI" class="mobile-mockup-image max-w-md w-full h-auto mx-auto">
+                </div>
+
+                <!-- Design Process Section -->
+                <div class="design-process">
+                    <h2>💡 Design Process – Double Diamond</h2>
+
+                    <!-- Discover Phase -->
+                    <div class="process-phase">
+                        <div class="phase-header">
+                            <span class="phase-number">🔍 01</span>
+                            <h3>Discover</h3>
+                            <h4>Understanding the Problem</h4>
+                        </div>
+                        <p>
+                            Many people experience sensory overload in daily life — often triggered by noise, stress, or overstimulation. The challenge was to create an app that helps users regain calm and stay organized through a balanced, sensory-friendly interface.
+                        </p>
+                        
+                        <div class="phase-details">
+                            <div class="detail-section">
+                                <h5>Key Activities:</h5>
+                                <ul class="detail-list">
+                                    <li>Conducted user research guided by the DOT framework</li>
+                                    <li>Identified user pain points: anxiety, disorganization, overstimulation</li>
+                                    <li>Researched existing calming and mindfulness apps for best practices</li>
+                                </ul>
+                            </div>
+                            
+                            <div class="detail-section">
+                                <h5>Key Insights:</h5>
+                                <ul class="detail-list">
+                                    <li>Users need personalized calming tools, not generic relaxation apps</li>
+                                    <li>Simple navigation reduces stress and supports accessibility</li>
+                                    <li>Visuals of nature and gentle colors increase calmness</li>
+                                </ul>
+                            </div>
+                        </div>
+                        
+                        <div class="project-image-section mobile-mockup">
+                            <img src="../src/assets/off/brainstromming.jpg" alt="Research summary, moodboard, or user persona" class="mobile-mockup-image">
+                        </div>
+                    </div>
+
+                    <!-- Define Phase -->
+                    <div class="process-phase">
+                        <div class="phase-header">
+                            <span class="phase-number">🧭 02</span>
+                            <h3>Define</h3>
+                            <h4>Framing the Design Goal</h4>
+                        </div>
+                        <p>
+                            Based on research and early feedback, we defined our objective:
+                        </p>
+                        <blockquote class="design-quote">
+                            "Design a mobile app that helps users manage sensory overload through personalized, calming, and easy-to-navigate experiences."
+                        </blockquote>
+                        
+                        <div class="phase-details">
+                            <div class="detail-section">
+                                <h5>Key Activities:</h5>
+                                <ul class="detail-list">
+                                    <li>Defined user persona: "The overstimulated professional"</li>
+                                    <li>Mapped key user journeys (from stress trigger → calming experience)</li>
+                                    <li>Prioritized main features using MoSCoW (must-have calming, planning, and tracking tools)</li>
+                                </ul>
+                            </div>
+                        </div>
+                        
+                        <div class="project-image-section mobile-mockup flex justify-center items-center">
+                            <img src="../src/assets/off/persona.png" alt="Persona + journey map visualization" class="mobile-mockup-image max-w-md w-full h-auto mx-auto">
+                        </div>
+                    </div>
+
+                    <!-- Develop Phase -->
+                    <div class="process-phase">
+                        <div class="phase-header">
+                            <span class="phase-number">🧩 03</span>
+                            <h3>Develop</h3>
+                            <h4>Ideation, Design & Prototyping</h4>
+                        </div>
+                        <p>
+                            The app's visual and interaction design was inspired by nature, simplicity, and focus. I iteratively designed, tested, and refined prototypes using Figma and Flutter.
+                        </p>
+                        
+                        <div class="phase-details">
+                            <div class="detail-section">
+                                <h5>Key Activities:</h5>
+                                <ul class="detail-list">
+                                    <li>Created wireframes and prototypes of core features</li>
+                                    <li>Conducted usability testing with 5 users</li>
+                                    <li>Redesigned navigation based on cognitive walkthroughs</li>
+                                    <li>Developed Flutter prototype with real functionality</li>
+                                </ul>
+                            </div>
+                            
+                            <div class="detail-section">
+                                <h5>Core Features:</h5>
+                                <ul class="detail-list">
+                                    <li>🌿 Personalized Calming Audio: Custom ambient sounds for relaxation</li>
+                                    <li>🗓️ Planning & Checklist: Stay organized and reduce anxiety triggers</li>
+                                    <li>📈 Progress Tracking Diagram: Visual insights into emotional improvement</li>
+                                    <li>☀️ Interactive Home Screen: Shows plans, weather, and calming visuals</li>
+                                    <li>🔒 User Profile & Secure Login: Safe and personalized experience</li>
+                                </ul>
+                            </div>
+                        </div>
+                        
+                        <div class="project-image-section mobile-mockup">
+                            <img src="../src/assets/off/main_screens.png" alt="Screens of calming audio, home page, and tracking diagram" class="mobile-mockup-image">
+                        </div>
+                    </div>
+
+                    <!-- Deliver Phase -->
+                    <div class="process-phase">
+                        <div class="phase-header">
+                            <span class="phase-number">🚀 04</span>
+                            <h3>Deliver</h3>
+                            <h4>Final Solution & Development</h4>
+                        </div>
+                        <p>
+                            The final Flutter app integrates all features into a smooth, accessible experience. It uses calming visuals, intuitive navigation, and personalized tools to empower users to take control of their sensory wellbeing.
+                        </p>
+                        
+                        <div class="phase-details">
+                            <div class="detail-section">
+                                <h5>Key Activities:</h5>
+                                <ul class="detail-list">
+                                    <li>Built functional prototype with Flutter and Firebase</li>
+                                    <li>Integrated backend and sensor data for real-time support</li>
+                                    <li>Designed consistent, minimal interface with soft tones and clear icons</li>
+                                    <li>Conducted usability tests to refine flow and visual comfort</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Outcome Section -->
+                <div class="project-outcome">
+                    <h2>🌟 Outcome / Impact</h2>
+                    <ul class="outcome-list">
+                        <li>✅ Delivered a user-friendly, sensory-conscious mobile experience</li>
+                        <li>✅ Supported mental wellness through personalization and calm design</li>
+                        <li>✅ Validated usability improvements through structured user testing</li>
+                        <li>✅ Demonstrated strong integration of UX design and Flutter development</li>
+                    </ul>
+                    <div class="project-button-container flex justify-center">
+                        <a href="https://www.figma.com/design/MxIjcpuEGOVHNoTNXMyNQW/OFF?node-id=0-1&t=LROZZg1HOqDAZWT5-1" class="figma-button" target="_blank" rel="noopener noreferrer">
+                            View Figma
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Reflection Section -->
+                <div class="project-reflection">
+                    <h2>✏️ Reflection</h2>
+                    <p>
+                        This project helped me understand the power of empathetic design — how calm visuals, intuitive flows, and thoughtful interactions can reduce stress.
+                    </p>
+                    <p>
+                        I learned to merge user-centered design with mobile development, building not only a functional product but a meaningful experience.
+                    </p>
+                    <blockquote class="design-quote" style="margin-top: 1.5rem;">
+                        "Designing for calmness taught me that usability isn't just about efficiency — it's about emotional wellbeing."
+                    </blockquote>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer Container (will be populated by JavaScript) -->
+    <div id="footer-container"></div>
+
+    <script src="../src/js/script.js"></script>
+</body>
+</html>
+

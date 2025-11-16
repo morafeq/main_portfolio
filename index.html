@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mohammed Rafeq - UX/UI Designer</title>
+  <!-- Google Fonts - Space Grotesk -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="src/css/styles.css">
+</head>
+<body>
+  <!-- Hero Section -->
+  <section id="home" class="relative h-screen flex flex-col justify-center overflow-hidden">
+
+    <!-- Canvas Background -->
+    <canvas id="canvas-background" class="absolute inset-0 -z-10 w-full h-full"></canvas>
+    
+    <!-- Header Section -->
+    <header id="main-header" class="fixed top-0 left-0 right-0 flex items-center justify-between px-6 sm:px-10 py-4 sm:py-6 z-50 transition-all duration-300">
+      <!-- Logo/Name - Left -->
+      <div class="text-white/90 text-xl sm:text-2xl font-bold uppercase tracking-wide">
+        Mohammed R.
+      </div>
+
+      <!-- Desktop Navigation - Center -->
+      <nav class="hidden md:flex items-center justify-center gap-8 absolute left-1/2 transform -translate-x-1/2" aria-label="Main navigation">
+        <a href="#projects" class="text-white/90 text-sm uppercase tracking-wide hover:text-white transition-all duration-200" aria-label="Projects">PROJECTS</a>
+        <a href="#about" class="text-white/90 text-sm uppercase tracking-wide hover:text-white transition-all duration-200" aria-label="About">ABOUT</a>
+      </nav>
+
+      <!-- Right Section -->
+      <div class="flex justify-end items-center">
+        <!-- Desktop Button -->
+        <a href="#contact" class="open-for-work-btn hidden md:inline-block border border-white/50 rounded-full py-1.5 px-4 text-xs uppercase tracking-wide text-white/90 transition-all duration-200 ease-in-out" aria-label="Available for UX/UI projects">
+          OPEN FOR Work
+        </a>
+
+        <!-- Mobile Menu Button -->
+        <button id="mobile-menu-btn" class="md:hidden w-10 h-10 flex flex-col items-center justify-center gap-1.5 z-50 relative" aria-label="Toggle menu">
+          <span class="w-6 h-0.5 bg-white/90 rounded-full transition-all duration-300"></span>
+          <span class="w-6 h-0.5 bg-white/90 rounded-full transition-all duration-300"></span>
+          <span class="w-6 h-0.5 bg-white/90 rounded-full transition-all duration-300"></span>
+        </button>
+      </div>
+    </header>
+
+    <!-- Mobile Menu -->
+    <div id="mobile-menu" class="fixed inset-0 bg-black/95 backdrop-blur-lg z-10 md:hidden hidden">
+      <div class="flex items-center justify-between px-6 pt-8 absolute top-0 left-0 right-0 z-20">
+        <!-- <div class="text-white/90 text-xl font-bold uppercase tracking-wide">MOHAMMED R.</div> -->
+        <button id="close-mobile-menu" type="button" class="w-10 h-10 flex items-center justify-center text-white/90 hover:text-white transition-colors" aria-label="Close menu" title="Close menu">
+          
+        </button>
+      </div>
+      <nav class="flex flex-col items-center justify-center h-full gap-8" aria-label="Mobile navigation">
+        <a href="#projects" class="text-white/90 text-2xl uppercase tracking-wide hover:text-white transition-all duration-200 text-center">PROJECTS</a>
+        <a href="#about" class="text-white/90 text-2xl uppercase tracking-wide hover:text-white transition-all duration-200 text-center">ABOUT</a>
+        <a href="#contact" class="open-for-work-btn border-2 border-white/50 rounded-full py-3 px-8 text-sm uppercase tracking-wide text-white/90 transition-all duration-200 text-center">OPEN FOR Work</a>
+      </nav>
+    </div>
+
+    <!-- Center Hero Text -->
+    <div class="flex justify-center items-center flex-col text-center flex-1 hero-content">
+      <p class="text-white/50 text-sm uppercase tracking-widest mb-6 hero-subtitle">UX/UI Designer and Frontend Developer</p>
+      <h1 class="text-white/90 font-semibold leading-tight font-space max-w-5xl px-6">
+        <div class="text-5xl sm:text-6xl lg:text-7xl tracking-tight">Designing and Shaping</div>
+        <div class="text-5xl sm:text-6xl lg:text-7xl tracking-tight mt-2">intuitive digital experiences.</div>
+      </h1>
+      <p class="text-white/60 text-lg sm:text-xl mt-8 max-w-2xl px-6 tracking-wide">
+        Crafting seamless digital experiences through 
+        <span class="text-white/90"> user-centered design</span> and 
+        <span class="text-white/90"> innovative solutions</span>
+      </p>
+    </div>
+
+    <!-- Scroll Indicator - Bottom Left -->
+    <div class="absolute bottom-16 left-16 scroll-indicator">
+      <p class="text-white/70 text-xs uppercase tracking-wider">SCROLL ↓</p>
+    </div>
+
+    <!-- Center Arrow Icon -->
+    <div class="absolute bottom-10 left-1/2 transform -translate-x-1/2 arrow-icon">
+      <a href="#projects" class="arrow-button border border-white/60 rounded-full w-16 h-16 flex justify-center items-center transition-all duration-300" aria-label="Scroll to projects">
+        <svg class="arrow-icon-svg w-6 h-6 text-white/90" fill="none" strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" viewBox="0 0 24 24" stroke="currentColor">
+          <path d="M19 14l-7 7m0 0l-7-7m7 7V3"></path>
+        </svg>
+      </a>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section id="projects" class="relative min-h-screen bg-gradient-to-b from-[#1a1a1a] to-[#0a0a0a] py-24 px-6 sm:px-10 lg:px-20">
+    <!-- Section Header -->
+    <div class="max-w-7xl mx-auto mb-16">
+      <div>
+        <span class="text-white/40 text-sm uppercase tracking-wider mb-4 block">// SELECTED Projects</span>
+        <h2 class="text-6xl sm:text-7xl lg:text-8xl font-bold text-white/90 mb-6 leading-none tracking-tight">
+          RECENT<br><span class="text-white/60">PROJECTS</span>
+        </h2>
+      </div>
+    </div>
+
+    <!-- Projects Grid -->
+    <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-6 lg:gap-8" id="projects-grid">
+      <!-- Projects will be inserted here by JavaScript -->
+    </div>
+
+    <!-- Decorative Elements -->
+    <div class="absolute top-1/4 right-10 w-64 h-64 bg-purple-600/5 rounded-full blur-3xl pointer-events-none"></div>
+    <div class="absolute bottom-1/4 left-10 w-96 h-96 bg-blue-600/5 rounded-full blur-3xl pointer-events-none"></div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="relative min-h-screen bg-gradient-to-b from-[#0a0a0a] via-[#1a1a1a] to-[#0a0a0a] py-24 px-6 sm:px-10 lg:px-20">
+    <div class="max-w-7xl mx-auto">
+      <!-- Section Header -->
+      <div class="mb-20">
+        <span class="text-white/40 text-sm uppercase tracking-wider mb-4 block"> // ABOUT ME</span>
+        <h2 class="text-5xl sm:text-6xl lg:text-7xl font-bold text-white/90 mb-6 leading-none tracking-tight">
+          WHO I AM
+        </h2>
+      </div>
+
+      <!-- Profile Section - Image + Intro -->
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-20 mb-32">
+        <!-- Left - Image -->
+        <div class="relative group">
+          <div class="relative aspect-square overflow-hidden rounded-2xl">
+            <div class="w-full h-full bg-gradient-to-br from-purple-600/20 to-blue-600/20 flex items-center justify-center backdrop-blur-sm">
+              <img src="src/assets/aboutme.jpeg" alt="Mohammed R. - UX/UI Designer" class="w-full h-full object-cover mix-blend-luminosity group-hover:mix-blend-normal transition-all duration-500">
+            </div>
+            <div class="absolute inset-0 border-2 border-white/20 rounded-2xl group-hover:border-white/40 transition-all duration-500 pointer-events-none"></div>
+            <div class="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent opacity-60"></div>
+          </div>
+        </div>
+
+        <!-- Right - Introduction -->
+        <div class="flex flex-col justify-center space-y-6">
+          <div>
+            <h3 class="text-3xl sm:text-4xl font-bold text-white/90 mb-4 tracking-tight">
+              Hi, I'm <span class="text-white font-bold">Mohammed R.</span>
+            </h3>
+            <p class="text-xl text-white/70 mb-6 tracking-wide">
+              UX/UI Designer & Frontend Developer
+            </p>
+          </div>
+
+          <p class="text-white/80 text-lg leading-relaxed">
+            I'm a passionate designer specializing in creating meaningful digital experiences 
+            that bridge the gap between user needs and business goals. With a keen eye for 
+            detail and a user-first mindset, I transform complex challenges into elegant, 
+            intuitive solutions.
+          </p>
+
+          <p class="text-white/70 text-base leading-relaxed">
+            My approach combines strategic thinking with creative execution, ensuring every 
+            design decision is backed by research and aligned with real user needs. I believe 
+            in the power of design to solve problems and create delightful experiences.
+          </p>
+
+          <!-- CTA Buttons -->
+          <div class="flex flex-wrap gap-4 pt-4">
+            <a href="src/cv.pdf" target="_blank" rel="noopener noreferrer" class="open-for-work-btn px-8 py-3 border border-white/50 rounded-full text-sm uppercase tracking-wide text-white/90 transition-all duration-300 ease-in-out flex items-center gap-2">
+              <svg class="w-4 h-4 transition-colors duration-300" fill="none" strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" viewBox="0 0 24 24" stroke="currentColor">
+                <path d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"></path>
+                <path d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z"></path>
+              </svg>
+              View Resume
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Skills Section -->
+      <div class="mb-32">
+        <h3 class="text-3xl sm:text-4xl font-bold text-white/90 mb-16 text-center tracking-tight">
+          Core Skills
+        </h3>
+        
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-16">
+          <!-- UX/UI Skills -->
+          <div>
+            <div class="flex items-center justify-center mb-8">
+              <h4 class="text-2xl font-bold text-white/90 uppercase tracking-wide">UX/UI Design</h4>
+            </div>
+            
+            <div class="grid grid-cols-2 sm:grid-cols-3 gap-4" id="ux-skills">
+              <!-- Skills will be inserted here by JavaScript -->
+            </div>
+          </div>
+
+          <!-- Frontend Skills -->
+          <div>
+            <div class="flex items-center justify-center mb-8">
+              <h4 class="text-2xl font-bold text-white/90 uppercase tracking-wide">Frontend Development</h4>
+            </div>
+            
+            <div class="grid grid-cols-2 sm:grid-cols-3 gap-4" id="frontend-skills">
+              <!-- Skills will be inserted here by JavaScript -->
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Services Section -->
+      <div>
+        <div class="text-center mb-16">
+          <h3 class="text-3xl sm:text-4xl font-bold text-white/90 mb-4 tracking-tight">
+            Services I Offer
+          </h3>
+          <p class="text-white/60 text-base max-w-2xl mx-auto">
+            How I can help your company achieve its design and product goals
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6" id="services">
+          <!-- Services will be inserted here by JavaScript -->
+        </div>
+      </div>
+    </div>
+
+    <!-- Decorative Background Elements -->
+    <div class="absolute top-1/4 right-10 w-96 h-96 bg-purple-600/5 rounded-full blur-3xl pointer-events-none"></div>
+    <div class="absolute bottom-1/4 left-10 w-96 h-96 bg-blue-600/5 rounded-full blur-3xl pointer-events-none"></div>
+  </section>
+
+  <!-- Footer -->
+  <footer id="contact" class="relative bg-gradient-to-b from-[#0a0a0a] to-[#000000] border-t border-white/10">
+    <div class="max-w-7xl mx-auto px-6 sm:px-10 lg:px-20 py-12">
+      <!-- Main Footer Content -->
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-12 mb-12">
+        <!-- Brand Section -->
+        <div class="text-center md:text-left">
+          <h3 class="text-2xl font-bold text-white/90 mb-4 tracking-tight">
+            Mohammed R.
+          </h3>
+          <p class="text-white/60 text-sm leading-relaxed mb-6">
+            UX/UI Designer & Frontend Developer crafting beautiful digital experiences.
+          </p>
+          
+          <!-- Social Links -->
+          <div class="flex gap-4 justify-center md:justify-start" id="social-links">
+            <!-- Social links will be inserted here by JavaScript -->
+          </div>
+        </div>
+
+        <!-- Quick Links -->
+        <div class="text-center md:text-left">
+          <h4 class="text-lg font-semibold text-white/90 mb-4 uppercase tracking-wider">
+            Quick Links
+          </h4>
+          <ul class="space-y-3">
+            <li><a href="#home" class="text-white/60 text-sm hover:text-white transition-colors duration-300 inline-flex items-center gap-2 group"><span class="w-0 h-px bg-white group-hover:w-4 transition-all duration-300"></span>Home</a></li>
+            <li><a href="#projects" class="text-white/60 text-sm hover:text-white transition-colors duration-300 inline-flex items-center gap-2 group"><span class="w-0 h-px bg-white group-hover:w-4 transition-all duration-300"></span>Projects</a></li>
+            <li><a href="#about" class="text-white/60 text-sm hover:text-white transition-colors duration-300 inline-flex items-center gap-2 group"><span class="w-0 h-px bg-white group-hover:w-4 transition-all duration-300"></span>About</a></li>
+            <li><a href="#contact" class="text-white/60 text-sm hover:text-white transition-colors duration-300 inline-flex items-center gap-2 group"><span class="w-0 h-px bg-white group-hover:w-4 transition-all duration-300"></span>Contact</a></li>
+          </ul>
+        </div>
+
+        <!-- Contact Info -->
+        <div class="text-center md:text-left">
+          <h4 class="text-lg font-semibold text-white/90 mb-4 uppercase tracking-wider">
+            Get In Touch
+          </h4>
+          <ul class="space-y-4">
+            <li class="flex items-start gap-3 text-white/60 text-sm justify-center md:justify-start">
+              <svg class="w-5 h-5 mt-0.5 flex-shrink-0" fill="none" strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" viewBox="0 0 24 24" stroke="currentColor">
+                <path d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path>
+              </svg>
+              <a href="mailto:msa.rafeq@gmail.com" class="hover:text-white transition-colors">msa.rafeq@gmail.com</a>
+            </li>
+            <li class="flex items-start gap-3 text-white/60 text-sm justify-center md:justify-start">
+              <svg class="w-5 h-5 mt-0.5 flex-shrink-0" fill="none" strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" viewBox="0 0 24 24" stroke="currentColor">
+                <path d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"></path>
+              </svg>
+              <a href="tel:+31687562519" class="hover:text-white transition-colors">+31 6875 62 519</a>
+            </li>
+            <li class="flex items-start gap-3 text-white/60 text-sm justify-center md:justify-start">
+              <svg class="w-5 h-5 mt-0.5 flex-shrink-0" fill="none" strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" viewBox="0 0 24 24" stroke="currentColor">
+                <path d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"></path>
+                <path d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"></path>
+              </svg>
+              <span>Eindhoven, Netherlands</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Divider -->
+      <div class="border-t border-white/10 pt-8">
+        <div class="flex justify-center items-center">
+          <p class="text-white/50 text-sm text-center">
+            © <span id="current-year"></span> Mohammed R. All rights reserved.
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Decorative Elements -->
+    <div class="absolute top-0 left-1/4 w-64 h-64 bg-purple-600/5 rounded-full blur-3xl pointer-events-none"></div>
+  </footer>
+
+  <!-- Service Modal -->
+  <div id="service-modal" class="fixed inset-0 z-50 hidden flex items-center justify-center p-4 bg-black/80 backdrop-blur-sm">
+    <div id="service-modal-content" class="bg-gradient-to-br from-[#1a1a1a] to-[#0a0a0a] border border-white/20 rounded-2xl p-8 max-w-2xl w-full max-h-[90vh] overflow-y-auto shadow-2xl">
+      <!-- Modal content will be inserted here by JavaScript -->
+    </div>
+  </div>
+
+  <script src="src/js/script.js"></script>
+</body>
+</html>

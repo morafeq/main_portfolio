@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HelloBak - Mohammed Rafeq</title>
+    <link rel="stylesheet" href="../src/css/styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body>
+    <!-- Background Image -->
+    <div class="header-bg">
+        <img src="../src/assets/header-bg-color.png" alt="">
+    </div>
+
+    <!-- Header Container (will be populated by JavaScript) -->
+    <div id="header-container"></div>
+
+    <!-- Project Content -->
+    <section class="project-section" style="padding-top: 100px;">
+        <div class="project-container">
+            <!-- Back Button -->
+            <a href="../index.html#projects" class="back-button">
+                <img src="../src/assets/right-arrow.png" alt="Back" class="back-arrow back-arrow-left">
+                Back to Projects
+            </a>
+
+            <!-- Project Header -->
+            <div class="project-header">
+                <h1 class="project-title">Web Application Redesign</h1>
+                <p class="project-subtitle">UX/UI Designer · Front-End Developer</p>
+                <div class="project-meta">
+                    <span class="meta-item"><strong>Tools:</strong> Figma · React.js · Git · CMD / DOT Framework</span>
+                    <span class="meta-item"><strong>Duration:</strong> 5 months (Internship Project)</span>
+                </div>
+            </div>
+
+            <!-- Overview Section -->
+            <div class="project-content">
+                <div class="project-overview">
+                    <h2>Overview</h2>
+                    <p>
+                        HelloBak is a Dutch logistics startup specializing in delivering bulky or heavy goods from local wholesale and hardware markets to individuals and freelancers.
+                    </p>
+                    <p>
+                        I redesigned and rebuilt HelloBak's web application to improve usability for drivers and staff, streamline logistics workflows, and enhance the delivery experience.
+                    </p>
+                </div>
+
+                <!-- Hero Image -->
+                <div class="project-hero-image">
+                    <img src="../src/assets/hellobak/hero_image.png" alt="Hero mockup of the HelloBak dashboard or app interface" class="vertical-hero-image">
+                </div>
+
+                <!-- Design Process Section -->
+                <div class="design-process">
+                    <h2>💡 Design Process – Double Diamond</h2>
+
+                    <!-- Discover Phase -->
+                    <div class="process-phase">
+                        <div class="phase-header">
+                            <span class="phase-number">🔍 01</span>
+                            <h3>Discover</h3>
+                            <h4>Understanding the Current System</h4>
+                        </div>
+                        <p>
+                            The existing HelloBak app, designed by a previous intern, had major usability issues. My goal was to uncover pain points and understand the workflow challenges of both drivers and administrative staff.
+                        </p>
+                        
+                        <div class="phase-details">
+                            <div class="detail-section">
+                                <h5>Key Activities:</h5>
+                                <ul class="detail-list">
+                                    <li>Field usability testing with real users (drivers & staff)</li>
+                                    <li>Stakeholder interviews to understand workflows</li>
+                                    <li>Competitive analysis (Uber Drive, Brenger, AnyVan)</li>
+                                    <li>Research guided by the DOT Framework</li>
+                                </ul>
+                            </div>
+                            
+                            <div class="detail-section">
+                                <h5>Key Insights:</h5>
+                                <ul class="detail-list">
+                                    <li>The interface lacked clarity and responsiveness</li>
+                                    <li>Order and driver management workflows were inefficient</li>
+                                    <li>Users needed real-time feedback and easier navigation</li>
+                                </ul>
+                            </div>
+                        </div>
+                        
+                        <div class="project-image-section">
+                            <img src="../src/assets/hellobak/mapping.png" alt="Research summary, user feedback quotes, or workflow diagram" class="mobile-mockup-image">
+                        </div>
+                    </div>
+
+                    <!-- Define Phase -->
+                    <div class="process-phase">
+                        <div class="phase-header">
+                            <span class="phase-number">🧭 02</span>
+                            <h3>Define</h3>
+                            <h4>Identifying the Core Challenge</h4>
+                        </div>
+                        <p>
+                            Based on research, I defined the main goal:
+                        </p>
+                        <blockquote class="design-quote">
+                            "How might we redesign HelloBak's web app to make order management intuitive and efficient for both drivers and admins?"
+                        </blockquote>
+                        
+                        <div class="phase-details">
+                            <div class="detail-section">
+                                <h5>Key Activities:</h5>
+                                <ul class="detail-list">
+                                    <li>Created personas for drivers, admins, and freelancers</li>
+                                    <li>Conducted workflow mapping & task analysis</li>
+                                    <li>Prioritized features using MoSCoW method</li>
+                                    <li>Defined success metrics (usability, task completion time, satisfaction)</li>
+                                </ul>
+                            </div>
+                        </div>
+                        
+                        <div class="project-image-section">
+                            <img src="../src/assets/hellobak/Sophie_Persona.png" alt="Persona / user journey map / task flow diagram" class="mobile-mockup-image">
+                        </div>
+                    </div>
+
+                    <!-- Develop Phase -->
+                    <div class="process-phase">
+                        <div class="phase-header">
+                            <span class="phase-number">🧩 03</span>
+                            <h3>Develop</h3>
+                            <h4>Prototyping & Iteration</h4>
+                        </div>
+                        <p>
+                            I followed an Agile-Scrum process with weekly sprints, designing and testing new interface versions in Figma, then developing them into a working prototype.
+                        </p>
+                        
+                        <div class="phase-details">
+                            <div class="detail-section">
+                                <h5>Key Activities:</h5>
+                                <ul class="detail-list">
+                                    <li>Designed low- and high-fidelity wireframes (v1.0 → v1.3)</li>
+                                    <li>Conducted four rounds of usability testing</li>
+                                    <li>Collaborated daily with mentor using Scrum standups</li>
+                                    <li>Built static UI prototypes with HTML, CSS, JavaScript</li>
+                                    <li>Migrated to React.js for scalability and reusability</li>
+                                </ul>
+                            </div>
+                            
+                            <div class="detail-section">
+                                <h5>Result:</h5>
+                                <p>A streamlined, responsive design with clear navigation, improved booking flow, and intuitive driver dashboards.</p>
+                            </div>
+                        </div>
+                        
+                        <div class="project-image-section">
+                            <img src="../src/assets/hellobak/prototype_iterations.png" alt="Wireframes, Figma screens, and prototype iterations" class="mobile-mockup-image">
+                        </div>
+                    </div>
+
+                    <!-- Deliver Phase -->
+                    <div class="process-phase">
+                        <div class="phase-header">
+                            <span class="phase-number">🚀 04</span>
+                            <h3>Deliver</h3>
+                            <h4>Building & Testing the Final Product</h4>
+                        </div>
+                        <p>
+                            The final solution was a partially functional front-end built in React, integrated with backend APIs for data and booking management.
+                        </p>
+                        
+                        <div class="phase-details">
+                            <div class="detail-section">
+                                <h5>Key Activities:</h5>
+                                <ul class="detail-list">
+                                    <li>Developed reusable React components</li>
+                                    <li>Implemented booking flow, notifications, and invoice pages</li>
+                                    <li>Conducted final usability validation with real users</li>
+                                    <li>Documented findings and presented outcomes to HelloBak management</li>
+                                </ul>
+                            </div>
+                            
+                            <div class="detail-section">
+                                <h5>Core Features:</h5>
+                                <ul class="detail-list">
+                                    <li>Modern, responsive interface</li>
+                                    <li>Role-based dashboard for drivers and admins</li>
+                                    <li>Improved notifications and tracking flow</li>
+                                </ul>
+                            </div>
+                        </div>
+                        
+                        <div class="project-image-section">
+                            <img src="../src/assets/hellobak/final_UI.png" alt="Final UI mockups / React demo preview / dashboard view" class="mobile-mockup-image">
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Outcome Section -->
+                <div class="project-outcome">
+                    <h2>🌟 Outcome / Impact</h2>
+                    <ul class="outcome-list">
+                        <li>✅ Improved app usability and task efficiency for all user roles</li>
+                        <li>✅ Delivered a functional React prototype ready for production integration</li>
+                        <li>✅ Established a scalable front-end structure for future development</li>
+                        <li>✅ Positive feedback from HelloBak staff and management</li>
+                    </ul>
+                    <div class="project-button-container flex justify-center gap-4">
+                        <a href="https://www.figma.com/design/KjygJeUoNfHZl3SmlKw0cs/HelloBak?node-id=0-1&t=lQXJRSMJAbaEPjLB-1" class="figma-button" target="_blank" rel="noopener noreferrer">
+                            View Figma
+                        </a>
+                        <a href="https://hellobak.nl/" class="figma-button website-button" target="_blank" rel="noopener noreferrer">
+                            Visit Website
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Reflection Section -->
+                <div class="project-reflection">
+                    <h2>✏️ Reflection</h2>
+                    <p>
+                        This internship taught me how to balance real-world company expectations with academic documentation and research rigor.
+                    </p>
+                    <p>
+                        I learned to work in Agile-Scrum, conduct structured usability testing, and build production-level React components based on user feedback.
+                    </p>
+                    <blockquote class="design-quote" style="margin-top: 1.5rem;">
+                        "This project taught me how research and front-end design can come together to create real impact — not just beautiful screens, but tools that make work easier for people."
+                    </blockquote>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer Container (will be populated by JavaScript) -->
+    <div id="footer-container"></div>
+
+    <script src="../src/js/script.js"></script>
+</body>
+</html>
+
