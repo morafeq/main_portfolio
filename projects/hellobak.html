@@ -11,6 +11,9 @@
     <script src="https://cdn.tailwindcss.com"></script>
 </head>
 <body>
+    <!-- Scroll Progress Indicator -->
+    <div id="scroll-progress" class="fixed top-0 left-0 h-1 bg-gradient-to-r from-purple-600 via-blue-600 to-cyan-600 z-50 transition-all duration-150" style="width: 0%;"></div>
+    
     <!-- Background Image -->
     <div class="header-bg">
         <img src="../src/assets/header-bg-color.png" alt="">
@@ -23,13 +26,13 @@
     <section class="project-section" style="padding-top: 100px;">
         <div class="project-container">
             <!-- Back Button -->
-            <a href="../index.html#projects" class="back-button">
+            <a href="../index.html#projects" class="back-button fade-in-left">
                 <img src="../src/assets/right-arrow.png" alt="Back" class="back-arrow back-arrow-left">
                 Back to Projects
             </a>
 
             <!-- Project Header -->
-            <div class="project-header">
+            <div class="project-header fade-in-down">
                 <h1 class="project-title">Web Application Redesign</h1>
                 <p class="project-subtitle">UX/UI Designer · Front-End Developer</p>
                 <div class="project-meta">
@@ -40,7 +43,7 @@
 
             <!-- Overview Section -->
             <div class="project-content">
-                <div class="project-overview">
+                <div class="project-overview fade-in-up">
                     <h2>Overview</h2>
                     <p>
                         HelloBak is a Dutch logistics startup specializing in delivering bulky or heavy goods from local wholesale and hardware markets to individuals and freelancers.
@@ -51,16 +54,16 @@
                 </div>
 
                 <!-- Hero Image -->
-                <div class="project-hero-image">
+                <div class="project-hero-image fade-in-scale">
                     <img src="../src/assets/hellobak/hero_image.png" alt="Hero mockup of the HelloBak dashboard or app interface" class="vertical-hero-image">
                 </div>
 
                 <!-- Design Process Section -->
                 <div class="design-process">
-                    <h2>💡 Design Process – Double Diamond</h2>
+                    <h2 class="fade-in-down">💡 Design Process – Double Diamond</h2>
 
                     <!-- Discover Phase -->
-                    <div class="process-phase">
+                    <div class="process-phase fade-in-up">
                         <div class="phase-header">
                             <span class="phase-number">🔍 01</span>
                             <h3>Discover</h3>
@@ -91,13 +94,13 @@
                             </div>
                         </div>
                         
-                        <div class="project-image-section">
+                        <div class="project-image-section fade-in-scale">
                             <img src="../src/assets/hellobak/mapping.png" alt="Research summary, user feedback quotes, or workflow diagram" class="mobile-mockup-image">
                         </div>
                     </div>
 
                     <!-- Define Phase -->
-                    <div class="process-phase">
+                    <div class="process-phase fade-in-up">
                         <div class="phase-header">
                             <span class="phase-number">🧭 02</span>
                             <h3>Define</h3>
@@ -122,13 +125,13 @@
                             </div>
                         </div>
                         
-                        <div class="project-image-section">
+                        <div class="project-image-section fade-in-scale">
                             <img src="../src/assets/hellobak/Sophie_Persona.png" alt="Persona / user journey map / task flow diagram" class="mobile-mockup-image">
                         </div>
                     </div>
 
                     <!-- Develop Phase -->
-                    <div class="process-phase">
+                    <div class="process-phase fade-in-up">
                         <div class="phase-header">
                             <span class="phase-number">🧩 03</span>
                             <h3>Develop</h3>
@@ -156,13 +159,13 @@
                             </div>
                         </div>
                         
-                        <div class="project-image-section">
+                        <div class="project-image-section fade-in-scale">
                             <img src="../src/assets/hellobak/prototype_iterations.png" alt="Wireframes, Figma screens, and prototype iterations" class="mobile-mockup-image">
                         </div>
                     </div>
 
                     <!-- Deliver Phase -->
-                    <div class="process-phase">
+                    <div class="process-phase fade-in-up">
                         <div class="phase-header">
                             <span class="phase-number">🚀 04</span>
                             <h3>Deliver</h3>
@@ -193,14 +196,14 @@
                             </div>
                         </div>
                         
-                        <div class="project-image-section">
+                        <div class="project-image-section fade-in-scale">
                             <img src="../src/assets/hellobak/final_UI.png" alt="Final UI mockups / React demo preview / dashboard view" class="mobile-mockup-image">
                         </div>
                     </div>
                 </div>
 
                 <!-- Outcome Section -->
-                <div class="project-outcome">
+                <div class="project-outcome fade-in-up">
                     <h2>🌟 Outcome / Impact</h2>
                     <ul class="outcome-list">
                         <li>✅ Improved app usability and task efficiency for all user roles</li>
@@ -219,7 +222,7 @@
                 </div>
 
                 <!-- Reflection Section -->
-                <div class="project-reflection">
+                <div class="project-reflection fade-in-up">
                     <h2>✏️ Reflection</h2>
                     <p>
                         This internship taught me how to balance real-world company expectations with academic documentation and research rigor.

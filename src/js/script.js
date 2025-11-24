@@ -160,7 +160,7 @@ function renderProjects() {
   if (!projectsGrid) return;
 
   projectsGrid.innerHTML = projects.map((project, index) => `
-    <a href="projects/${project.filename}.html" class="project-card group relative flex flex-col rounded-2xl overflow-hidden cursor-pointer block bg-[#1a1a1a] border border-white/10 hover:border-white/30 transition-all duration-300">
+    <a href="projects/${project.filename}.html" class="project-card fade-in-up group relative flex flex-col rounded-2xl overflow-hidden cursor-pointer block bg-[#1a1a1a] border border-white/10 hover:border-white/30 transition-all duration-300">
       <!-- Image Section (Top) -->
       <div class="relative overflow-hidden bg-[#0a0a0a]">
         <img src="${project.image}" alt="${project.title}" class="project-image w-full h-auto block">
@@ -213,7 +213,7 @@ function renderSkills() {
 
   if (uxSkillsContainer) {
     uxSkillsContainer.innerHTML = uxSkills.map(skill => `
-      <div class="skill-card group relative h-32 bg-white/5 backdrop-blur-sm border border-white/10 rounded-xl p-5 text-center hover:bg-white/10 hover:border-white/30 transition-all duration-300 flex flex-col items-center justify-center">
+      <div class="skill-card fade-in-scale group relative h-32 bg-white/5 backdrop-blur-sm border border-white/10 rounded-xl p-5 text-center hover:bg-white/10 hover:border-white/30 transition-all duration-300 flex flex-col items-center justify-center">
         <div class="text-3xl mb-3">${skill.icon}</div>
         <div class="text-white/80 text-xs font-medium tracking-wide leading-tight">${skill.name}</div>
       </div>
@@ -222,7 +222,7 @@ function renderSkills() {
 
   if (frontendSkillsContainer) {
     frontendSkillsContainer.innerHTML = frontendSkills.map(skill => `
-      <div class="skill-card group relative h-32 bg-white/5 backdrop-blur-sm border border-white/10 rounded-xl p-5 text-center hover:bg-white/10 hover:border-white/30 transition-all duration-300 flex flex-col items-center justify-center">
+      <div class="skill-card fade-in-scale group relative h-32 bg-white/5 backdrop-blur-sm border border-white/10 rounded-xl p-5 text-center hover:bg-white/10 hover:border-white/30 transition-all duration-300 flex flex-col items-center justify-center">
         <div class="text-3xl mb-3">${skill.icon}</div>
         <div class="text-white/80 text-xs font-medium tracking-wide leading-tight">${skill.name}</div>
       </div>
@@ -236,7 +236,7 @@ function renderServices() {
   if (!servicesContainer) return;
 
   servicesContainer.innerHTML = services.map((service, index) => `
-    <div class="service-card group relative h-full bg-gradient-to-br from-white/5 to-white/[0.02] backdrop-blur-sm border border-white/10 rounded-2xl p-8 hover:border-white/30 hover:bg-white/10 transition-all duration-500">
+    <div class="service-card fade-in-up group relative h-full bg-gradient-to-br from-white/5 to-white/[0.02] backdrop-blur-sm border border-white/10 rounded-2xl p-8 hover:border-white/30 hover:bg-white/10 transition-all duration-500">
       <div class="text-5xl mb-6 group-hover:scale-110 transition-transform duration-300">${service.icon}</div>
       <h4 class="text-xl font-bold text-white/90 mb-3 tracking-tight">${service.title}</h4>
       <p class="text-white/60 text-sm leading-relaxed">${service.description}</p>
@@ -568,20 +568,62 @@ function initCanvasBackground() {
 function initScrollAnimations() {
   const observerOptions = {
     threshold: 0.1,
-    rootMargin: '0px 0px -100px 0px'
+    rootMargin: '0px 0px -50px 0px'
   };
 
   const observer = new IntersectionObserver((entries) => {
     entries.forEach(entry => {
       if (entry.isIntersecting) {
         entry.target.classList.add('visible');
+        // Once animated, we can unobserve to improve performance
+        observer.unobserve(entry.target);
       }
     });
   }, observerOptions);
 
-  document.querySelectorAll('.fade-in-up').forEach(el => {
-    observer.observe(el);
+  // Observe all animation classes
+  const animationClasses = [
+    '.fade-in-up',
+    '.fade-in-down',
+    '.fade-in-left',
+    '.fade-in-right',
+    '.fade-in-scale',
+    '.slide-in-left',
+    '.slide-in-right',
+    '.zoom-in',
+    '.rotate-in'
+  ];
+
+  animationClasses.forEach(className => {
+    document.querySelectorAll(className).forEach((el, index) => {
+      // Add staggered delay for grid items
+      if (el.closest('.grid') || el.closest('[class*="grid"]')) {
+        const delay = (index % 3) * 0.1; // Stagger by 0.1s for every 3 items
+        el.style.transitionDelay = `${delay}s`;
+      }
+      observer.observe(el);
+    });
   });
+
+  // Parallax effect for decorative elements
+  initParallaxEffects();
+}
+
+// Parallax scroll effects
+function initParallaxEffects() {
+  const parallaxElements = document.querySelectorAll('.parallax-slow, .parallax-fast');
+  
+  const handleScroll = () => {
+    const scrolled = window.pageYOffset;
+    
+    parallaxElements.forEach(el => {
+      const speed = el.classList.contains('parallax-fast') ? 0.5 : 0.3;
+      const yPos = -(scrolled * speed);
+      el.style.transform = `translateY(${yPos}px)`;
+    });
+  };
+
+  window.addEventListener('scroll', handleScroll, { passive: true });
 }
 
 // Set current year
@@ -753,10 +795,11 @@ if (typeof module !== 'undefined' && module.exports) {
   module.exports = { initCanvasBackground };
 }
 
-// Handle header scroll effect
+// Handle header scroll effect and scroll progress
 function initHeaderScroll() {
   const header = document.getElementById('main-header');
   const heroSection = document.getElementById('home');
+  const scrollProgress = document.getElementById('scroll-progress');
   
   if (!header || !heroSection) return;
   
@@ -764,14 +807,22 @@ function initHeaderScroll() {
     const heroBottom = heroSection.offsetTop + heroSection.offsetHeight;
     const scrollPosition = window.scrollY;
     
+    // Header scroll effect
     if (scrollPosition > heroBottom - 100) {
       header.classList.add('scrolled');
     } else {
       header.classList.remove('scrolled');
     }
+    
+    // Scroll progress indicator
+    if (scrollProgress) {
+      const windowHeight = document.documentElement.scrollHeight - window.innerHeight;
+      const scrolled = (scrollPosition / windowHeight) * 100;
+      scrollProgress.style.width = `${Math.min(scrolled, 100)}%`;
+    }
   };
   
-  window.addEventListener('scroll', handleScroll);
+  window.addEventListener('scroll', handleScroll, { passive: true });
   handleScroll(); // Check initial state
 }
 
@@ -784,11 +835,15 @@ document.addEventListener('DOMContentLoaded', () => {
   renderSocialLinks();
   initCanvasBackground();
   initServiceModal();
-  initScrollAnimations();
   initHeaderScroll();
   setCurrentYear();
   // Render header and footer for project pages
   renderHeader();
   renderFooter();
+  // Initialize scroll animations after all content is rendered
+  // Use setTimeout to ensure DOM is fully updated
+  setTimeout(() => {
+    initScrollAnimations();
+  }, 100);
 });
 

@@ -180,6 +180,100 @@ html {
   transform: translateY(0);
 }
 
+.fade-in-down {
+  opacity: 0;
+  transform: translateY(-40px);
+  transition: opacity 0.8s ease-out, transform 0.8s ease-out;
+}
+
+.fade-in-down.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.fade-in-left {
+  opacity: 0;
+  transform: translateX(-40px);
+  transition: opacity 0.8s ease-out, transform 0.8s ease-out;
+}
+
+.fade-in-left.visible {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+.fade-in-right {
+  opacity: 0;
+  transform: translateX(40px);
+  transition: opacity 0.8s ease-out, transform 0.8s ease-out;
+}
+
+.fade-in-right.visible {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+.fade-in-scale {
+  opacity: 0;
+  transform: scale(0.9);
+  transition: opacity 0.8s ease-out, transform 0.8s ease-out;
+}
+
+.fade-in-scale.visible {
+  opacity: 1;
+  transform: scale(1);
+}
+
+.slide-in-left {
+  opacity: 0;
+  transform: translateX(-100px);
+  transition: opacity 1s ease-out, transform 1s ease-out;
+}
+
+.slide-in-left.visible {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+.slide-in-right {
+  opacity: 0;
+  transform: translateX(100px);
+  transition: opacity 1s ease-out, transform 1s ease-out;
+}
+
+.slide-in-right.visible {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+.zoom-in {
+  opacity: 0;
+  transform: scale(0.8);
+  transition: opacity 0.8s ease-out, transform 0.8s ease-out;
+}
+
+.zoom-in.visible {
+  opacity: 1;
+  transform: scale(1);
+}
+
+.rotate-in {
+  opacity: 0;
+  transform: rotate(-10deg) scale(0.9);
+  transition: opacity 0.8s ease-out, transform 0.8s ease-out;
+}
+
+.rotate-in.visible {
+  opacity: 1;
+  transform: rotate(0deg) scale(1);
+}
+
+/* Parallax effects */
+.parallax-slow,
+.parallax-fast {
+  will-change: transform;
+}
+
 /* Service card hover */
 .service-card {
   transition: transform 0.3s ease, border-color 0.3s ease;
@@ -473,22 +567,32 @@ html {
   margin: 4rem 0;
   border-radius: 1rem;
   overflow: hidden;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
 }
 
 .mobile-mockup-image {
-  width: 100%;
+  max-width: 100%;
+  width: auto;
   height: auto;
+  max-height: 80vh;
   display: block;
   border-radius: 1rem;
+  object-fit: contain;
+  margin: 0 auto;
 }
 
 .vertical-hero-image {
-  width: 100%;
-  max-width: 600px;
+  max-width: 100%;
+  width: auto;
   height: auto;
+  max-height: 80vh;
   display: block;
   margin: 0 auto;
   border-radius: 1rem;
+  object-fit: contain;
 }
 
 /* Design Process */
@@ -594,11 +698,41 @@ html {
 
 .project-image-section {
   margin: 3rem 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  overflow: hidden;
+}
+
+.project-image-section img {
+  max-width: 100%;
+  width: auto;
+  height: auto;
+  max-height: 80vh;
+  object-fit: contain;
+  display: block;
+  margin: 0 auto;
+  border-radius: 1rem;
 }
 
 .mobile-mockup {
   border-radius: 1rem;
   overflow: hidden;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+}
+
+.mobile-mockup img {
+  max-width: 100%;
+  width: auto;
+  height: auto;
+  max-height: 80vh;
+  object-fit: contain;
+  display: block;
+  margin: 0 auto;
 }
 
 .project-images-grid {
@@ -610,6 +744,19 @@ html {
 
 .project-images-grid .project-image-section {
   margin: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.project-images-grid .project-image-section img {
+  max-width: 100%;
+  width: auto;
+  height: auto;
+  max-height: 60vh;
+  object-fit: contain;
+  display: block;
+  margin: 0 auto;
 }
 
 /* Video Section */

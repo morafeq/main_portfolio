@@ -11,6 +11,9 @@
     <script src="https://cdn.tailwindcss.com"></script>
 </head>
 <body>
+    <!-- Scroll Progress Indicator -->
+    <div id="scroll-progress" class="fixed top-0 left-0 h-1 bg-gradient-to-r from-purple-600 via-blue-600 to-cyan-600 z-50 transition-all duration-150" style="width: 0%;"></div>
+    
     <!-- Background Image -->
     <div class="header-bg">
         <img src="../src/assets/header-bg-color.png" alt="">
@@ -23,13 +26,13 @@
     <section class="project-section" style="padding-top: 100px;">
         <div class="project-container">
             <!-- Back Button -->
-            <a href="../index.html#projects" class="back-button">
+            <a href="../index.html#projects" class="back-button fade-in-left">
                 <img src="../src/assets/right-arrow.png" alt="Back" class="back-arrow back-arrow-left">
                 Back to Projects
             </a>
 
             <!-- Project Header -->
-            <div class="project-header">
+            <div class="project-header fade-in-down">
                 <h1 class="project-title">A User-Centered App for Managing Sensory Overload</h1>
                 <p class="project-subtitle">UX/UI Designer · Mobile Developer</p>
                 <div class="project-meta">
@@ -40,7 +43,7 @@
 
             <!-- Overview Section -->
             <div class="project-content">
-                <div class="project-overview">
+                <div class="project-overview fade-in-up">
                     <h2>Overview</h2>
                     <p>
                         OFF is a smart mobile app designed to help users manage sensory overload through calming features, personalized support, and seamless interaction.
@@ -51,16 +54,16 @@
                 </div>
 
                 <!-- Hero Image -->
-                <div class="project-hero-image flex justify-center items-center">
+                <div class="project-hero-image flex justify-center items-center fade-in-scale">
                     <img src="../src/assets/off/2.png" alt="Hero mockup — nature-themed background or phone screen with app UI" class="mobile-mockup-image max-w-md w-full h-auto mx-auto">
                 </div>
 
                 <!-- Design Process Section -->
                 <div class="design-process">
-                    <h2>💡 Design Process – Double Diamond</h2>
+                    <h2 class="fade-in-down">💡 Design Process – Double Diamond</h2>
 
                     <!-- Discover Phase -->
-                    <div class="process-phase">
+                    <div class="process-phase fade-in-up">
                         <div class="phase-header">
                             <span class="phase-number">🔍 01</span>
                             <h3>Discover</h3>
@@ -90,13 +93,13 @@
                             </div>
                         </div>
                         
-                        <div class="project-image-section mobile-mockup">
+                        <div class="project-image-section mobile-mockup fade-in-scale">
                             <img src="../src/assets/off/brainstromming.jpg" alt="Research summary, moodboard, or user persona" class="mobile-mockup-image">
                         </div>
                     </div>
 
                     <!-- Define Phase -->
-                    <div class="process-phase">
+                    <div class="process-phase fade-in-up">
                         <div class="phase-header">
                             <span class="phase-number">🧭 02</span>
                             <h3>Define</h3>
@@ -120,13 +123,13 @@
                             </div>
                         </div>
                         
-                        <div class="project-image-section mobile-mockup flex justify-center items-center">
+                        <div class="project-image-section mobile-mockup flex justify-center items-center fade-in-scale">
                             <img src="../src/assets/off/persona.png" alt="Persona + journey map visualization" class="mobile-mockup-image max-w-md w-full h-auto mx-auto">
                         </div>
                     </div>
 
                     <!-- Develop Phase -->
-                    <div class="process-phase">
+                    <div class="process-phase fade-in-up">
                         <div class="phase-header">
                             <span class="phase-number">🧩 03</span>
                             <h3>Develop</h3>
@@ -159,13 +162,13 @@
                             </div>
                         </div>
                         
-                        <div class="project-image-section mobile-mockup">
+                        <div class="project-image-section mobile-mockup fade-in-scale">
                             <img src="../src/assets/off/main_screens.png" alt="Screens of calming audio, home page, and tracking diagram" class="mobile-mockup-image">
                         </div>
                     </div>
 
                     <!-- Deliver Phase -->
-                    <div class="process-phase">
+                    <div class="process-phase fade-in-up">
                         <div class="phase-header">
                             <span class="phase-number">🚀 04</span>
                             <h3>Deliver</h3>
@@ -190,7 +193,7 @@
                 </div>
 
                 <!-- Outcome Section -->
-                <div class="project-outcome">
+                <div class="project-outcome fade-in-up">
                     <h2>🌟 Outcome / Impact</h2>
                     <ul class="outcome-list">
                         <li>✅ Delivered a user-friendly, sensory-conscious mobile experience</li>
@@ -206,7 +209,7 @@
                 </div>
 
                 <!-- Reflection Section -->
-                <div class="project-reflection">
+                <div class="project-reflection fade-in-up">
                     <h2>✏️ Reflection</h2>
                     <p>
                         This project helped me understand the power of empathetic design — how calm visuals, intuitive flows, and thoughtful interactions can reduce stress.

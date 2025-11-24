@@ -13,6 +13,9 @@
   <link rel="stylesheet" href="src/css/styles.css">
 </head>
 <body>
+  <!-- Scroll Progress Indicator -->
+  <div id="scroll-progress" class="fixed top-0 left-0 h-1 bg-gradient-to-r from-purple-600 via-blue-600 to-cyan-600 z-50 transition-all duration-150" style="width: 0%;"></div>
+  
   <!-- Hero Section -->
   <section id="home" class="relative h-screen flex flex-col justify-center overflow-hidden">
 
@@ -97,7 +100,7 @@
   <section id="projects" class="relative min-h-screen bg-gradient-to-b from-[#1a1a1a] to-[#0a0a0a] py-24 px-6 sm:px-10 lg:px-20">
     <!-- Section Header -->
     <div class="max-w-7xl mx-auto mb-16">
-      <div>
+      <div class="fade-in-down">
         <span class="text-white/40 text-sm uppercase tracking-wider mb-4 block">// SELECTED Projects</span>
         <h2 class="text-6xl sm:text-7xl lg:text-8xl font-bold text-white/90 mb-6 leading-none tracking-tight">
           RECENT<br><span class="text-white/60">PROJECTS</span>
@@ -111,15 +114,15 @@
     </div>
 
     <!-- Decorative Elements -->
-    <div class="absolute top-1/4 right-10 w-64 h-64 bg-purple-600/5 rounded-full blur-3xl pointer-events-none"></div>
-    <div class="absolute bottom-1/4 left-10 w-96 h-96 bg-blue-600/5 rounded-full blur-3xl pointer-events-none"></div>
+    <div class="absolute top-1/4 right-10 w-64 h-64 bg-purple-600/5 rounded-full blur-3xl pointer-events-none parallax-slow"></div>
+    <div class="absolute bottom-1/4 left-10 w-96 h-96 bg-blue-600/5 rounded-full blur-3xl pointer-events-none parallax-slow"></div>
   </section>
 
   <!-- About Section -->
   <section id="about" class="relative min-h-screen bg-gradient-to-b from-[#0a0a0a] via-[#1a1a1a] to-[#0a0a0a] py-24 px-6 sm:px-10 lg:px-20">
     <div class="max-w-7xl mx-auto">
       <!-- Section Header -->
-      <div class="mb-20">
+      <div class="mb-20 fade-in-down">
         <span class="text-white/40 text-sm uppercase tracking-wider mb-4 block"> // ABOUT ME</span>
         <h2 class="text-5xl sm:text-6xl lg:text-7xl font-bold text-white/90 mb-6 leading-none tracking-tight">
           WHO I AM
@@ -129,7 +132,7 @@
       <!-- Profile Section - Image + Intro -->
       <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-20 mb-32">
         <!-- Left - Image -->
-        <div class="relative group">
+        <div class="relative group fade-in-left">
           <div class="relative aspect-square overflow-hidden rounded-2xl">
             <div class="w-full h-full bg-gradient-to-br from-purple-600/20 to-blue-600/20 flex items-center justify-center backdrop-blur-sm">
               <img src="src/assets/aboutme.jpeg" alt="Mohammed R. - UX/UI Designer" class="w-full h-full object-cover mix-blend-luminosity group-hover:mix-blend-normal transition-all duration-500">
@@ -140,7 +143,7 @@
         </div>
 
         <!-- Right - Introduction -->
-        <div class="flex flex-col justify-center space-y-6">
+        <div class="flex flex-col justify-center space-y-6 fade-in-right">
           <div>
             <h3 class="text-3xl sm:text-4xl font-bold text-white/90 mb-4 tracking-tight">
               Hi, I'm <span class="text-white font-bold">Mohammed R.</span>
@@ -178,13 +181,13 @@
 
       <!-- Skills Section -->
       <div class="mb-32">
-        <h3 class="text-3xl sm:text-4xl font-bold text-white/90 mb-16 text-center tracking-tight">
+        <h3 class="text-3xl sm:text-4xl font-bold text-white/90 mb-16 text-center tracking-tight fade-in-down">
           Core Skills
         </h3>
         
         <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-16">
           <!-- UX/UI Skills -->
-          <div>
+          <div class="fade-in-left">
             <div class="flex items-center justify-center mb-8">
               <h4 class="text-2xl font-bold text-white/90 uppercase tracking-wide">UX/UI Design</h4>
             </div>
@@ -195,7 +198,7 @@
           </div>
 
           <!-- Frontend Skills -->
-          <div>
+          <div class="fade-in-right">
             <div class="flex items-center justify-center mb-8">
               <h4 class="text-2xl font-bold text-white/90 uppercase tracking-wide">Frontend Development</h4>
             </div>
@@ -209,7 +212,7 @@
 
       <!-- Services Section -->
       <div>
-        <div class="text-center mb-16">
+        <div class="text-center mb-16 fade-in-down">
           <h3 class="text-3xl sm:text-4xl font-bold text-white/90 mb-4 tracking-tight">
             Services I Offer
           </h3>
@@ -225,8 +228,8 @@
     </div>
 
     <!-- Decorative Background Elements -->
-    <div class="absolute top-1/4 right-10 w-96 h-96 bg-purple-600/5 rounded-full blur-3xl pointer-events-none"></div>
-    <div class="absolute bottom-1/4 left-10 w-96 h-96 bg-blue-600/5 rounded-full blur-3xl pointer-events-none"></div>
+    <div class="absolute top-1/4 right-10 w-96 h-96 bg-purple-600/5 rounded-full blur-3xl pointer-events-none parallax-slow"></div>
+    <div class="absolute bottom-1/4 left-10 w-96 h-96 bg-blue-600/5 rounded-full blur-3xl pointer-events-none parallax-slow"></div>
   </section>
 
   <!-- Footer -->
@@ -235,7 +238,7 @@
       <!-- Main Footer Content -->
       <div class="grid grid-cols-1 md:grid-cols-3 gap-12 mb-12">
         <!-- Brand Section -->
-        <div class="text-center md:text-left">
+        <div class="text-center md:text-left fade-in-up">
           <h3 class="text-2xl font-bold text-white/90 mb-4 tracking-tight">
             Mohammed R.
           </h3>
@@ -250,7 +253,7 @@
         </div>
 
         <!-- Quick Links -->
-        <div class="text-center md:text-left">
+        <div class="text-center md:text-left fade-in-up">
           <h4 class="text-lg font-semibold text-white/90 mb-4 uppercase tracking-wider">
             Quick Links
           </h4>
@@ -263,7 +266,7 @@
         </div>
 
         <!-- Contact Info -->
-        <div class="text-center md:text-left">
+        <div class="text-center md:text-left fade-in-up">
           <h4 class="text-lg font-semibold text-white/90 mb-4 uppercase tracking-wider">
             Get In Touch
           </h4>
@@ -302,7 +305,7 @@
     </div>
 
     <!-- Decorative Elements -->
-    <div class="absolute top-0 left-1/4 w-64 h-64 bg-purple-600/5 rounded-full blur-3xl pointer-events-none"></div>
+    <div class="absolute top-0 left-1/4 w-64 h-64 bg-purple-600/5 rounded-full blur-3xl pointer-events-none parallax-slow"></div>
   </footer>
 
   <!-- Service Modal -->
