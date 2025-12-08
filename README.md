@@ -34,6 +34,7 @@ Works on all screen sizes
 
 📁 File Structure:
 /
+
 ├── index.html              # Main page
 ├── project-1.html          # Project detail pages
 ├── project-2.html
